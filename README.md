@@ -8,11 +8,11 @@ Un seul fichier, gratuit, pour Windows 10 et 11 (64 bits). Ouvre-le, et Vitrine 
 
 Windows peut afficher « Windows a protégé votre ordinateur », parce que l'app n'a pas de certificat payant : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 
-![Ton IA prépare tout](images/1-ton-ia-prepare-tout.png)
-![Elle voit ce qui marche](images/2-elle-voit-ce-qui-marche.png)
-![Gemini dessine](images/3-gemini-dessine.png)
-![Ton icône aussi](images/4-ton-icone-aussi.png)
-![Tout est gratuit](images/5-tout-est-gratuit.png)
+![Parle à ton IA](images/1-parle-a-ton-ia.png)
+![Elle regarde ce qui marche](images/2-elle-regarde-ce-qui-marche.png)
+![Un brouillon, puis la vraie](images/3-un-brouillon-puis-la-vraie.png)
+![Garde celles qui te plaisent](images/4-garde-celles-qui-te-plaisent.png)
+![C'est gratuit](images/5-c-est-gratuit.png)
 
 ## Ce qu'il te faut
 
