@@ -21,6 +21,8 @@ Windows peut afficher « Windows a protégé votre ordinateur », parce que l'ap
 
 Vitrine n'écoute que sur ton PC. Tes jeux et tes miniatures sont dans `Documents\Vitrine`.
 
+Avec Claude, elle ajoute un petit réglage dans le dossier de ton jeu pour lui transmettre tes messages (ça s'arrête dans « Mes agents »). Pour compter ce que chaque jeu consomme, elle lit sur ton PC les compteurs de jetons de la discussion de ce jeu, et n'envoie rien. Elle n'ouvre Roblox Studio que si tu acceptes. Le bouton micro utilise la saisie vocale de Windows.
+
 ## Licence
 
 L'app : © 2026 ditess, **tous droits réservés**. Elle est gratuite, mais elle ne peut être ni copiée, ni modifiée, ni décompilée, ni recréée, par une personne ou par une IA. En la téléchargeant, tu acceptes la [licence](LICENSE).
