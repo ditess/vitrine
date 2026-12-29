@@ -1,8 +1,8 @@
-version: 0.4.3
+version: 0.4.4
 files:
   - url: Installer-Vitrine.exe
-    sha512: E7Dwma+DEU+wIJxcAgwYn08CNXh7Q7PrpNBcizPfB5R7i7t25JlExG/SGqenewvksTjqHabTJS0HjuGMVPAxDQ==
+    sha512: ltbU31J457aEl6xqIGVrdVa2dGguOfCeaqpf30v3swWSsNhgWwB768L+o393BnagymiMjNJRSub9nTyjWW6kQQ==
 path: Installer-Vitrine.exe
-sha512: E7Dwma+DEU+wIJxcAgwYn08CNXh7Q7PrpNBcizPfB5R7i7t25JlExG/SGqenewvksTjqHabTJS0HjuGMVPAxDQ==
-releaseDate: '2026-12-27T16:52:42.850Z'
-signature: L+X0Z9Xigqqh3zacsC5LEWRkyQFtV51x35y3DsNZO4JpeINxG9X6s9FcxgXgdAiX20lr0wtwbYTk9K8abVJNCQ==
+sha512: ltbU31J457aEl6xqIGVrdVa2dGguOfCeaqpf30v3swWSsNhgWwB768L+o393BnagymiMjNJRSub9nTyjWW6kQQ==
+releaseDate: '2026-12-29T12:04:41.895Z'
+signature: fzXc2t4q1JA0TD8yWAm23DhVZ7CX/DUpFX0Ck+m6wya6hW76nIAiOXa90iVO8KlB3UbG2wKrOO1lQ3NtJT0JAg==
